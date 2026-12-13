@@ -1,5 +1,5 @@
 export const site = {
-  name: "Can Lojistik",
+  name: "Anadolu Lojistik",
   tagline: "Türkiye'nin her köşesine güvenli teslimat",
   phone: "+90 242 255 06 98",
   phoneHref: "tel:+902422550698",
@@ -71,7 +71,7 @@ export const corporatePages = [
     slug: "hakkimizda",
     title: "Hakkımızda",
     summary:
-      "Can Lojistik olarak karayolu, proje ve depolama çözümleriyle işletmelerin lojistik yükünü hafifletiyoruz.",
+      "Anadolu Lojistik olarak karayolu, proje ve depolama çözümleriyle işletmelerin lojistik yükünü hafifletiyoruz.",
   },
   {
     slug: "etik-ve-uyum",
@@ -156,7 +156,7 @@ export const sampleShipments: Record<string, TrackingShipment> = {
       {
         date: "2 Ekim 2026",
         time: "11:00",
-        location: "Can Lojistik Depo",
+        location: "Anadolu Lojistik Depo",
         status: "Stok kaydı güncellendi",
       },
       {

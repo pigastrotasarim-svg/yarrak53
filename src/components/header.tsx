@@ -1,10 +1,10 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Menu, Search, X } from "lucide-react";
+import { BrandLogo } from "@/components/brand-logo";
 import { navItems, site } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
@@ -43,23 +43,8 @@ export function Header() {
       )}
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
-        <Link href="/" className="relative z-10 flex items-center gap-3">
-          <Image
-            src="/images/logo.jpg"
-            alt={site.name}
-            width={52}
-            height={52}
-            className="size-12 rounded-full object-cover ring-2 ring-amber/80 shadow-lg"
-            priority
-          />
-          <div className="leading-tight">
-            <span className="block font-display text-xl tracking-[0.04em] text-white sm:text-2xl">
-              CAN
-            </span>
-            <span className="block text-[0.7rem] font-semibold uppercase tracking-[0.28em] text-amber">
-              Lojistik
-            </span>
-          </div>
+        <Link href="/" className="relative z-10 shrink-0">
+          <BrandLogo />
         </Link>
 
         <nav className="hidden items-center gap-1 lg:flex">

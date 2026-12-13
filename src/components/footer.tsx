@@ -1,9 +1,9 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { Mail, MapPin, Phone } from "lucide-react";
+import { BrandLogo } from "@/components/brand-logo";
 import { corporatePages, services, site as fallback } from "@/lib/site";
 import type { PublicSiteContact } from "@/lib/site-settings";
 
@@ -44,21 +44,7 @@ export function Footer() {
       />
       <div className="relative mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 lg:grid-cols-3 lg:px-8">
         <div>
-          <div className="flex items-center gap-3">
-            <Image
-              src="/images/logo.jpg"
-              alt={site.name}
-              width={48}
-              height={48}
-              className="size-12 rounded-full object-cover ring-1 ring-amber/60"
-            />
-            <div>
-              <p className="font-display text-2xl tracking-wide">CAN</p>
-              <p className="text-xs uppercase tracking-[0.28em] text-amber">
-                Lojistik
-              </p>
-            </div>
-          </div>
+          <BrandLogo />
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/70">
             Karayolu taşımacılığı, proje lojistiği ve depolama hizmetleriyle
             Türkiye genelinde güvenilir sevkiyat çözümleri.
